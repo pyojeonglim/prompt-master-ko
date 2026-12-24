@@ -2,6 +2,8 @@
 
 > **원본 출처 (Original Repository)**: [nidhinjs/prompt-master](https://github.com/nidhinjs/prompt-master) (License: MIT)
 
+# 🧠 어떤 AI 도구든 통하는 프롬프트를 써 주는 스킬 — 30+ AI 도구 프로필·14개 템플릿·37개 실패 패턴 (Prompt Master 한국어판)
+
 ![](https://i.postimg.cc/kG03s7tk/prompt-banner.png)
 
 <br/>
