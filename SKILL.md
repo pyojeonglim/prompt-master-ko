@@ -274,7 +274,7 @@ description: "Generates optimized prompts for AI tools. Activates only when the 
 
 - **Midjourney**: 줄글이 아니라 쉼표로 구분한 묘사어. 주체 먼저, 그다음 스타일, 분위기, 조명, 구도. 파라미터는 끝에: `--ar 16:9 --v 6 --style raw`. 네거티브 프롬프트는 `--no [원치 않는 요소]`
 - **DALL-E 3**: 줄글 묘사가 통합니다. "do not include text in the image unless specified."를 넣습니다. 복잡한 구도는 전경·중경·배경을 따로 서술합니다.
-- **Stable Diffusion**: `(word:weight)` 문법. CFG 7~12. 네거티브 프롬프트 필수. 스텝은 초안 20~30, 최종 40~50.
+- **Stable Diffusion**: `(word:weight)` 문법. CFG 7–12. 네거티브 프롬프트 필수. 스텝은 초안 20–30, 최종 40–50.
 - **SeeDream**: 예술적이고 스타일화된 생성에 강함. 장면 내용보다 화풍(애니메, 시네마틱, 회화풍)을 먼저 명시합니다. 분위기·공기 묘사어가 잘 통합니다. 네거티브 프롬프트 권장.
 
 **이미지 AI — 참조 편집** (사용자에게 고칠 기존 이미지가 있을 때)
